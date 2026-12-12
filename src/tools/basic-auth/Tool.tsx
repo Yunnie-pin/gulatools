@@ -4,6 +4,7 @@ import { ErrorText } from "@/components/ErrorText"
 import { Field } from "@/components/Field"
 import { GlassInput } from "@/components/glass/GlassInput"
 import { GlassPanel } from "@/components/glass/GlassPanel"
+import { Hint } from "@/components/Hint"
 import { ValueRow } from "@/components/ValueRow"
 import { useMessages } from "@/i18n/locale"
 import { attempt } from "@/lib/result"
@@ -70,7 +71,7 @@ export default function BasicAuthTool() {
             <ErrorText className="py-2.5">{result.error}</ErrorText>
           ))}
       </GlassPanel>
-      <p className="text-xs text-ink-soft">{t.utf8Hint}</p>
+      <Hint>{t.utf8Hint}</Hint>
     </div>
   )
 }

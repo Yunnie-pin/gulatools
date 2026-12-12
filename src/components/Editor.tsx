@@ -1,3 +1,5 @@
+import { defaultHighlightStyle, HighlightStyle, syntaxHighlighting } from "@codemirror/language"
+import { tags } from "@lezer/highlight"
 import CodeMirror, { EditorView, type Extension, Prec } from "@uiw/react-codemirror"
 import { useMemo } from "react"
 import { useEditorSettings } from "@/lib/editor-settings"
@@ -10,7 +12,18 @@ const glassTheme = Prec.highest(
     ".cm-scroller": { fontFamily: "var(--font-mono)", lineHeight: "1.6" },
     ".cm-gutters": { backgroundColor: "transparent", border: "none", color: "var(--ink-soft)" },
     ".cm-activeLine, .cm-activeLineGutter": { backgroundColor: "var(--glass-hover)" },
+    ".cm-placeholder": { color: "var(--ink-soft)" },
   }),
+)
+
+// I have nothing but my burger and I want nothing more
+const lightHighlight = syntaxHighlighting(
+  HighlightStyle.define([
+    ...defaultHighlightStyle.specs,
+    { tag: [tags.typeName, tags.namespace], color: "#065" },
+    { tag: [tags.regexp, tags.escape, tags.special(tags.string)], color: "#930" },
+    { tag: tags.invalid, color: "#b00" },
+  ]),
 )
 
 type EditorProps = {
@@ -27,12 +40,13 @@ export function Editor({ value, onChange, language, placeholder, label }: Editor
   const extensions = useMemo(
     () => [
       glassTheme,
+      ...(resolved === "light" ? [lightHighlight] : []),
       EditorView.theme({ "&": { fontSize: `${fontSize}px` } }),
       ...(wrap ? [EditorView.lineWrapping] : []),
       EditorView.contentAttributes.of({ "aria-label": label }),
       ...(language ? [language] : []),
     ],
-    [language, label, fontSize, wrap],
+    [language, label, fontSize, wrap, resolved],
   )
   const setup = useMemo(() => ({ lineNumbers, foldGutter: lineNumbers }), [lineNumbers])
 

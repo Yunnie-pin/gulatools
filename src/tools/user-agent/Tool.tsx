@@ -4,6 +4,7 @@ import { ClearButton } from "@/components/ActionButtons"
 import { GlassButton } from "@/components/glass/GlassButton"
 import { GlassTextarea } from "@/components/glass/GlassInput"
 import { GlassPanel } from "@/components/glass/GlassPanel"
+import { Hint } from "@/components/Hint"
 import { ValueRow } from "@/components/ValueRow"
 import { useMessages } from "@/i18n/locale"
 import { usePersistentState } from "@/lib/persist"
@@ -46,7 +47,7 @@ export default function UserAgentTool() {
           <ValueRow label="CPU" value={info.cpu} />
         </GlassPanel>
       )}
-      {info && <p className="text-xs text-ink-soft">{t.reducedHint}</p>}
+      {info && <Hint>{t.reducedHint}</Hint>}
     </div>
   )
 }

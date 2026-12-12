@@ -2,6 +2,7 @@ import { Cpu, Globe, type LucideIcon, Monitor } from "lucide-react"
 import { useEffect, useMemo, useState } from "react"
 import { CopyButton } from "@/components/CopyButton"
 import { GlassPanel } from "@/components/glass/GlassPanel"
+import { Hint } from "@/components/Hint"
 import { SectionHeading } from "@/components/SectionHeading"
 import { ValueRow } from "@/components/ValueRow"
 import { useMessages } from "@/i18n/locale"
@@ -84,7 +85,7 @@ export default function DeviceInfoTool() {
   return (
     <div className="flex flex-col gap-4">
       <div className="flex flex-wrap items-center justify-between gap-2">
-        <p className="max-w-2xl text-xs text-ink-soft">{t.privacyHint}</p>
+        <Hint>{t.privacyHint}</Hint>
         <CopyButton text={report} shortcut />
       </div>
       <div className="grid gap-4 lg:grid-cols-2">

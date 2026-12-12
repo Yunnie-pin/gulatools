@@ -27,7 +27,15 @@ export const test = base.extend<{ guard: Guard }>({
 
 export { expect }
 
+async function settleAnimations(page: Page) {
+  await page.evaluate(async () => {
+    const finite = document.getAnimations().filter((a) => a.effect?.getComputedTiming().endTime !== Infinity)
+    await Promise.allSettled(finite.map((a) => a.finished))
+  })
+}
+
 export async function expectAccessible(page: Page) {
+  await settleAnimations(page)
   const { violations } = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21aa"]).analyze()
   const summary = violations.map((v) => `${v.id} (${v.impact}): ${v.nodes.map((n) => n.target.join(" ")).join(", ")}`)
   expect(summary).toEqual([])
