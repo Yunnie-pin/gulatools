@@ -11,7 +11,7 @@ export default defineConfig({
     VitePWA({
       registerType: "autoUpdate",
       injectRegister: false,
-      includeAssets: ["gula-white.svg", "apple-touch-icon.png"],
+      includeAssets: ["app-icon.svg", "gula-white.svg", "apple-touch-icon.png"],
       manifest: {
         name: "GulaTools",
         short_name: "GulaTools",
