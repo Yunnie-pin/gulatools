@@ -27,7 +27,7 @@
     <circle cx="980" cy="210" r="420" fill="url(#glow)"/>
     <g class="orbit" style="transform-origin:980px 210px;animation-duration:60s;"><circle cx="980" cy="210" r="270" fill="none" stroke="#fff" stroke-opacity="0.16"/><circle cx="1196" cy="48" r="5" fill="#47cd89"/></g>
     <g class="orbit" style="transform-origin:980px 210px;animation-duration:90s;animation-direction:reverse"><circle cx="980" cy="210" r="400" fill="none" stroke="#fff" stroke-opacity="0.16"/><circle cx="1300" cy="-30" r="5" fill="#47cd89"/></g>
-    <g class="float"><svg x="72" y="62" width="104" height="104" viewBox="18 18 72 72">
+    <g class="float"><g transform="translate(46 36) scale(1.4444)">
   <defs>
     <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="108" height="108">
       <rect width="108" height="108" fill="#fff"/>
@@ -42,7 +42,7 @@
   <circle cx="69.5" cy="69.5" r="14" fill="#FFD23F"/>
   <path d="M64.9 65.5l-4 4 4 4M74.1 65.5l4 4-4 4M71.1 63.5l-3.2 12" fill="none" stroke="#0b0b0d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
   <rect x="18.5" y="18.5" width="71" height="71" rx="15.5" fill="none" stroke="#fff" stroke-opacity=".22"/>
-</svg></g>
+</g></g>
     <text x="196" y="142" font-size="76" fill="#f5f5f7" font-weight="700" letter-spacing="-2">GulaTools</text>
     <text x="72" y="222" font-size="29" fill="#f5f5f7" font-weight="600">Developer tools, right in your browser.</text>
     <text x="72" y="262" font-size="24" fill="#b4c3bc" >Nothing you paste ever leaves your device.</text>
