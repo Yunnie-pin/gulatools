@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="740" viewBox="0 0 1280 740" role="img" aria-label="Six categories: Formatter 7 tools, Converter 13, Encoder 8, Crypto 9, Generator 6, Text 11">
+  <title>Six categories: Formatter 7 tools, Converter 13, Encoder 8, Crypto 9, Generator 6, Text 11</title>
+  <defs>
+    <clipPath id="frame"><rect width="1280" height="740" rx="28"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eef4f1"/><stop offset="1" stop-color="#b9cfc5"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#085d3a" stop-opacity="0.16"/><stop offset="1" stop-color="#085d3a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity="0.8"/><stop offset="1" stop-color="#fff" stop-opacity="0.5"/></linearGradient>
+    <linearGradient id="back" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8fb0a2"/><stop offset=".6" stop-color="#a9c4b8"/></linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f1f7f4"/><stop offset="1" stop-color="#cfded7"/></linearGradient>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Noto Sans", Arial, sans-serif; }
+    .mono { font-family: ui-monospace, "Cascadia Code", Consolas, Menlo, "DejaVu Sans Mono", monospace; white-space: pre; }
+    .orbit { animation: spin 60s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .sheet { animation: peek 6s ease-in-out infinite; }
+    @keyframes peek { 0%, 60%, 100% { transform: none; } 30% { transform: translateY(-14px); } }
+    @media (prefers-reduced-motion: reduce) { [class] { animation: none; } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="740" fill="url(#bg)"/>
+
+    <circle cx="640" cy="370" r="620" fill="url(#glow)"/>
+    <g class="orbit" style="transform-origin:640px 370px;animation-duration:80s;"><circle cx="640" cy="370" r="330" fill="none" stroke="#3c5a4e" stroke-opacity="0.22"/><circle cx="904" cy="172" r="5" fill="#085d3a"/></g>
+    <g class="orbit" style="transform-origin:640px 370px;animation-duration:120s;animation-direction:reverse"><circle cx="640" cy="370" r="560" fill="none" stroke="#3c5a4e" stroke-opacity="0.22"/><circle cx="1088" cy="34" r="5" fill="#085d3a"/></g>
+    <g transform="translate(70 68)">
+      <path d="M0 56A22 22 0 0 1 22 34L146 34C170 34 172 0 198 0L318 0A22 22 0 0 1 340 22L340 250A22 22 0 0 1 318 272L22 272A22 22 0 0 1 0 250Z" fill="url(#back)"/>
+      <g class="sheet" style="animation-delay:0.0s"><rect x="24" y="46" width="292" height="150" rx="12" fill="#fbfdfc"/><path d="M44 66H150" stroke="#085d3a" stroke-width="5" stroke-linecap="round"/></g>
+      <path transform="translate(0 74)" d="M0 22A22 22 0 0 1 22 0L118 0C144 0 146 32 172 32L318 32A22 22 0 0 1 340 54L340 176A22 22 0 0 1 318 198L22 198A22 22 0 0 1 0 176Z" fill="url(#front)" stroke="#fff" stroke-opacity="0.95"/>
+      <g transform="translate(26 136) scale(1.6666666666666667)" fill="none" stroke="#085d3a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72"/><path d="m14 7 3 3"/><path d="M5 6v4"/><path d="M19 14v4"/><path d="M10 2v2"/><path d="M7 8H3"/><path d="M21 16h-4"/><path d="M11 3H9"/></g>
+      <text x="26" y="222" font-size="38" fill="#141416" font-weight="700" letter-spacing="-.5">Formatter</text><text x="26" y="253" font-size="25" fill="#3f4d47" >7 tools</text>
+    </g>
+    <g transform="translate(470 68)">
+      <path d="M0 56A22 22 0 0 1 22 34L146 34C170 34 172 0 198 0L318 0A22 22 0 0 1 340 22L340 250A22 22 0 0 1 318 272L22 272A22 22 0 0 1 0 250Z" fill="url(#back)"/>
+      <g class="sheet" style="animation-delay:0.5s"><rect x="24" y="46" width="292" height="150" rx="12" fill="#fbfdfc"/><path d="M44 66H150" stroke="#085d3a" stroke-width="5" stroke-linecap="round"/></g>
+      <path transform="translate(0 74)" d="M0 22A22 22 0 0 1 22 0L118 0C144 0 146 32 172 32L318 32A22 22 0 0 1 340 54L340 176A22 22 0 0 1 318 198L22 198A22 22 0 0 1 0 176Z" fill="url(#front)" stroke="#fff" stroke-opacity="0.95"/>
+      <g transform="translate(26 136) scale(1.6666666666666667)" fill="none" stroke="#085d3a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 3-3 3 3"/><path d="M13 18H7a2 2 0 0 1-2-2V6"/><path d="m22 15-3 3-3-3"/><path d="M11 6h6a2 2 0 0 1 2 2v10"/></g>
+      <text x="26" y="222" font-size="38" fill="#141416" font-weight="700" letter-spacing="-.5">Converter</text><text x="26" y="253" font-size="25" fill="#3f4d47" >13 tools</text>
+    </g>
+    <g transform="translate(870 68)">
+      <path d="M0 56A22 22 0 0 1 22 34L146 34C170 34 172 0 198 0L318 0A22 22 0 0 1 340 22L340 250A22 22 0 0 1 318 272L22 272A22 22 0 0 1 0 250Z" fill="url(#back)"/>
+      <g class="sheet" style="animation-delay:1.0s"><rect x="24" y="46" width="292" height="150" rx="12" fill="#fbfdfc"/><path d="M44 66H150" stroke="#085d3a" stroke-width="5" stroke-linecap="round"/></g>
+      <path transform="translate(0 74)" d="M0 22A22 22 0 0 1 22 0L118 0C144 0 146 32 172 32L318 32A22 22 0 0 1 340 54L340 176A22 22 0 0 1 318 198L22 198A22 22 0 0 1 0 176Z" fill="url(#front)" stroke="#fff" stroke-opacity="0.95"/>
+      <g transform="translate(26 136) scale(1.6666666666666667)" fill="none" stroke="#085d3a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.15V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2h-3.35"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="m5 16-3 3 3 3"/><path d="m9 22 3-3-3-3"/></g>
+      <text x="26" y="222" font-size="38" fill="#141416" font-weight="700" letter-spacing="-.5">Encoder</text><text x="26" y="253" font-size="25" fill="#3f4d47" >8 tools</text>
+    </g>
+    <g transform="translate(70 406)">
+      <path d="M0 56A22 22 0 0 1 22 34L146 34C170 34 172 0 198 0L318 0A22 22 0 0 1 340 22L340 250A22 22 0 0 1 318 272L22 272A22 22 0 0 1 0 250Z" fill="url(#back)"/>
+      <g class="sheet" style="animation-delay:1.5s"><rect x="24" y="46" width="292" height="150" rx="12" fill="#fbfdfc"/><path d="M44 66H150" stroke="#085d3a" stroke-width="5" stroke-linecap="round"/></g>
+      <path transform="translate(0 74)" d="M0 22A22 22 0 0 1 22 0L118 0C144 0 146 32 172 32L318 32A22 22 0 0 1 340 54L340 176A22 22 0 0 1 318 198L22 198A22 22 0 0 1 0 176Z" fill="url(#front)" stroke="#fff" stroke-opacity="0.95"/>
+      <g transform="translate(26 136) scale(1.6666666666666667)" fill="none" stroke="#085d3a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 9.807V6a1 1 0 00-1-1c-2 0-4.49-1.19-6.24-2.72a1.17 1.17 0 00-1.52 0C9.5 3.8 7 5 5 5a1 1 0 00-1 1v7c0 3.88 2.107 6.254 5 7.796"/><path d="M19 17v-2a2 2 0 00-4 0v2"/><rect x="13" y="17" width="8" height="5" rx="1"/></g>
+      <text x="26" y="222" font-size="38" fill="#141416" font-weight="700" letter-spacing="-.5">Crypto</text><text x="26" y="253" font-size="25" fill="#3f4d47" >9 tools</text>
+    </g>
+    <g transform="translate(470 406)">
+      <path d="M0 56A22 22 0 0 1 22 34L146 34C170 34 172 0 198 0L318 0A22 22 0 0 1 340 22L340 250A22 22 0 0 1 318 272L22 272A22 22 0 0 1 0 250Z" fill="url(#back)"/>
+      <g class="sheet" style="animation-delay:2.0s"><rect x="24" y="46" width="292" height="150" rx="12" fill="#fbfdfc"/><path d="M44 66H150" stroke="#085d3a" stroke-width="5" stroke-linecap="round"/></g>
+      <path transform="translate(0 74)" d="M0 22A22 22 0 0 1 22 0L118 0C144 0 146 32 172 32L318 32A22 22 0 0 1 340 54L340 176A22 22 0 0 1 318 198L22 198A22 22 0 0 1 0 176Z" fill="url(#front)" stroke="#fff" stroke-opacity="0.95"/>
+      <g transform="translate(26 136) scale(1.6666666666666667)" fill="none" stroke="#085d3a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/></g>
+      <text x="26" y="222" font-size="38" fill="#141416" font-weight="700" letter-spacing="-.5">Generator</text><text x="26" y="253" font-size="25" fill="#3f4d47" >6 tools</text>
+    </g>
+    <g transform="translate(870 406)">
+      <path d="M0 56A22 22 0 0 1 22 34L146 34C170 34 172 0 198 0L318 0A22 22 0 0 1 340 22L340 250A22 22 0 0 1 318 272L22 272A22 22 0 0 1 0 250Z" fill="url(#back)"/>
+      <g class="sheet" style="animation-delay:2.5s"><rect x="24" y="46" width="292" height="150" rx="12" fill="#fbfdfc"/><path d="M44 66H150" stroke="#085d3a" stroke-width="5" stroke-linecap="round"/></g>
+      <path transform="translate(0 74)" d="M0 22A22 22 0 0 1 22 0L118 0C144 0 146 32 172 32L318 32A22 22 0 0 1 340 54L340 176A22 22 0 0 1 318 198L22 198A22 22 0 0 1 0 176Z" fill="url(#front)" stroke="#fff" stroke-opacity="0.95"/>
+      <g transform="translate(26 136) scale(1.6666666666666667)" fill="none" stroke="#085d3a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16"/><path d="M4 7V5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v2"/><path d="M9 20h6"/></g>
+      <text x="26" y="222" font-size="38" fill="#141416" font-weight="700" letter-spacing="-.5">Text</text><text x="26" y="253" font-size="25" fill="#3f4d47" >11 tools</text>
+    </g>
+  </g>
+</svg>

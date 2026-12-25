@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="GulaTools: developer tools, right in your browser">
+  <title>GulaTools: developer tools, right in your browser</title>
+  <defs>
+    <clipPath id="frame"><rect width="1280" height="420" rx="28"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0a1310"/><stop offset="1" stop-color="#17342a"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#47cd89" stop-opacity="0.3"/><stop offset="1" stop-color="#47cd89" stop-opacity="0"/></radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity="0.13"/><stop offset="1" stop-color="#fff" stop-opacity="0.04"/></linearGradient>
+    <linearGradient id="back" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5b7a6d"/><stop offset=".6" stop-color="#1c3a30"/></linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#24473a"/><stop offset="1" stop-color="#0e1c17"/></linearGradient>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Noto Sans", Arial, sans-serif; }
+    .mono { font-family: ui-monospace, "Cascadia Code", Consolas, Menlo, "DejaVu Sans Mono", monospace; white-space: pre; }
+    .orbit { animation: spin 60s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .scene { animation: scene 15s linear infinite both; }
+    .s1, .s2 { opacity: 0; }
+    .s1 { animation-delay: 5s; } .s2 { animation-delay: 10s; }
+    @keyframes scene { 0% { opacity: 0; } 3%, 31% { opacity: 1; } 34%, 100% { opacity: 0; } }
+    .float { animation: float 6s ease-in-out infinite; }
+    @keyframes float { 50% { transform: translateY(-8px); } }
+    @media (prefers-reduced-motion: reduce) { [class] { animation: none; } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="420" fill="url(#bg)"/>
+
+    <circle cx="980" cy="210" r="420" fill="url(#glow)"/>
+    <g class="orbit" style="transform-origin:980px 210px;animation-duration:60s;"><circle cx="980" cy="210" r="270" fill="none" stroke="#fff" stroke-opacity="0.16"/><circle cx="1196" cy="48" r="5" fill="#47cd89"/></g>
+    <g class="orbit" style="transform-origin:980px 210px;animation-duration:90s;animation-direction:reverse"><circle cx="980" cy="210" r="400" fill="none" stroke="#fff" stroke-opacity="0.16"/><circle cx="1300" cy="-30" r="5" fill="#47cd89"/></g>
+    <g class="float"><g transform="translate(46 44) scale(.3)" fill="#f5f5f7"><path d="m229 109 3 1 27 8 3 1c19 5 19 5 25 13l2 2q3 6 2 12v40l4-1 5-1 2-1q21-7 41-2h2l31 10c24 8 24 8 30 16l1 16v67q1 10-6 19l-19 13-4 1-28 15c-27 14-27 14-41 10l-14-6-15-7v2q1 14-7 24-6 6-15 8l-23 9c-45 19-45 19-62 13l-27-13-3-1c-22-11-22-11-28-18l-2-2q-8-13-7-28v-46c-1-26-1-26 5-34l13-8-1-2q-6-8-4-18v-44c0-31 0-31 8-39h2v-2q17-15 40-20l3-1 22-6 3-1q16-2 32 1m-96 38c-5 9-3 22-3 33v2l-1 42v4q2 5 6 8 6 2 13-1h2l7-2q23-7 45-9v-30l1-12h5l3 6v5l2 33 22 6c2-2 2-9 2-12q0-9 7-16 14-10 29-12l7-3v-7l1-31v-3c0-6 0-6-3-11q-14-8-29-12l-7-2c-33-9-85-5-109 24m150 51-5 2c-17 4-17 4-30 13l-1 13v10l3 1c18 7 18 7 24 15q5 17 3 36l1 23v6l1 3q-1 2 3 5l3 1 2 1 19 9 5 2c25 3 52-16 72-29l2-2c7-3 7-3 11-9l1-23v-40c1-13 1-13-2-25l-7-3-3-1-37-13c-22-8-44-1-65 5m-108 39-37 11c-11 3-11 3-20 9q-3 15-2 30v38c0 16 0 16 8 30q8 6 17 9l38 19 5 1h2a60 60 0 0 0 25-7l38-15 3-1 6-3q6-2 10-6c4-9 2-21 2-32l-2-42c0-14 0-14-5-25l-10-5-3-1q-18-7-37-11l-2-1q-18-4-36 2"/><path d="m389 211 4 3v5q-7 7-16 10l-3 1-26 10-16 6-4 1v9l1 2v5l1 4v24l-1 30v2l-3 9-5 1-3-2v-10l1-11v-29l-1-19q-2-9 4-16l2-7q4-4 10-6l4-1 2-1 32-12 2-1 9-5zm-128 53 2 1v7a113 113 0 0 1-29 11l-28 7-3 1h-2l-4 2v4l-2 18a212 212 0 0 0-2 46v2q1 5-2 9h-6q-4-5-3-12v-12a227 227 0 0 1 4-43v-6l5-8h2v-8l18-6 26-6 3-1q9-1 17-6zm8-124h6l2 5-2 6-16 10-3 1-31 10-3 1-3 1h-12v-7q4-4 9-4l2-1 3-1 25-7 2-1c11-4 11-4 20-11zm-126 8 4 1 3 1h4c38 7 38 7 49 17l1 4-2 3q-7 2-12-3-23-9-47-12h-6l-4-3q0-4 3-7zm-22 110 16 3 2 1 38 13 2 1 7 4v6q-6 2-12 0l-9-3q-17-7-35-12l-3-1-4-1-4-3v-6zm132-45q8 1 15 5l25 13 13 7q2 5-1 8l-17-5-37-19v-7z"/></g></g>
+    <text x="196" y="142" font-size="76" fill="#f5f5f7" font-weight="700" letter-spacing="-2">GulaTools</text>
+    <text x="72" y="222" font-size="29" fill="#f5f5f7" font-weight="600">Developer tools, right in your browser.</text>
+    <text x="72" y="262" font-size="24" fill="#b4c3bc" >Nothing you paste ever leaves your device.</text>
+    <rect x="72" y="306" width="122" height="44" rx="22" fill="url(#glass)" stroke="#fff" stroke-opacity="0.22"/><text x="133" y="335" font-size="20" fill="#f5f5f7" text-anchor="middle" font-weight="600">54 tools</text><rect x="208" y="306" width="152" height="44" rx="22" fill="url(#glass)" stroke="#fff" stroke-opacity="0.22"/><text x="284" y="335" font-size="20" fill="#f5f5f7" text-anchor="middle" font-weight="600">No uploads</text><rect x="374" y="306" width="172" height="44" rx="22" fill="url(#glass)" stroke="#fff" stroke-opacity="0.22"/><text x="460" y="335" font-size="20" fill="#f5f5f7" text-anchor="middle" font-weight="600">Works offline</text>
+    <rect x="712" y="40" width="508" height="340" rx="24" fill="#0d1613" fill-opacity="0.82" stroke="#fff" stroke-opacity="0.22"/>
+    <path d="M712 112H1220M712 208H1220" stroke="#fff" stroke-opacity=".14"/>
+    <g transform="translate(1048 66) scale(0.8333333333333334)" fill="none" stroke="#47cd89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></g><text x="1076" y="83" font-size="19" fill="#47cd89" font-weight="600">Runs locally</text>
+    <g class="scene s0"><text x="744" y="85" font-size="24" fill="#f5f5f7" font-weight="600">JSON Formatter</text><text class="mono" x="744" y="172" font-size="22" fill="#f5f5f7"><tspan fill="#f5f5f7">{"name":"gula","cubes":3}</tspan></text><text class="mono" x="744" y="252" font-size="22" fill="#f5f5f7">{</text><text class="mono" x="770" y="284" font-size="22" fill="#f5f5f7"><tspan fill="#ff8f85">"name"</tspan>: <tspan fill="#9ed48a">"gula"</tspan>,</text><text class="mono" x="770" y="316" font-size="22" fill="#f5f5f7"><tspan fill="#ff8f85">"cubes"</tspan>: <tspan fill="#e8b86a">3</tspan></text><text class="mono" x="744" y="348" font-size="22" fill="#f5f5f7">}</text></g>
+    <g class="scene s1"><text x="744" y="85" font-size="24" fill="#f5f5f7" font-weight="600">Base64</text><text class="mono" x="744" y="172" font-size="22" fill="#f5f5f7">gula manis</text><text class="mono" x="744" y="252" font-size="22" fill="#f5f5f7"><tspan fill="#9ed48a">Z3VsYSBtYW5pcw==</tspan></text></g>
+    <g class="scene s2"><text x="744" y="85" font-size="24" fill="#f5f5f7" font-weight="600">Case Converter</text><text class="mono" x="744" y="172" font-size="22" fill="#f5f5f7">gula tools</text><text class="mono" x="744" y="252" font-size="22" fill="#f5f5f7"><tspan fill="#9ed48a">gulaTools</tspan></text><text class="mono" x="744" y="284" font-size="22" fill="#f5f5f7"><tspan fill="#9ed48a">gula_tools</tspan></text><text class="mono" x="744" y="316" font-size="22" fill="#f5f5f7"><tspan fill="#9ed48a">gula-tools</tspan></text><text class="mono" x="744" y="348" font-size="22" fill="#f5f5f7"><tspan fill="#9ed48a">GULA_TOOLS</tspan></text></g>
+  </g>
+</svg>
